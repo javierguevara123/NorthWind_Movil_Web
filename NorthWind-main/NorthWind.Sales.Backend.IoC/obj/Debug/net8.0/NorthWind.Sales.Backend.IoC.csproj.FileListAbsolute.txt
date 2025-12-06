@@ -343,3 +343,4 @@ D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Sales.Backend.IoC\obj\Debug\net
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Sales.Backend.IoC\obj\Debug\net8.0\refint\NorthWind.Sales.Backend.IoC.dll
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Sales.Backend.IoC\obj\Debug\net8.0\NorthWind.Sales.Backend.IoC.pdb
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Sales.Backend.IoC\obj\Debug\net8.0\ref\NorthWind.Sales.Backend.IoC.dll
+D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Sales.Backend.IoC\obj\Debug\net8.0\NorthWind.Sales.Backend.IoC.sourcelink.json

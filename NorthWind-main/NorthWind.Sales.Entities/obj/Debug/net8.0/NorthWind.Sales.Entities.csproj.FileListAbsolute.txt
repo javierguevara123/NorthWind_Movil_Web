@@ -79,3 +79,4 @@ D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Sales.Entities\obj\Debug\net8.0
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Sales.Entities\obj\Debug\net8.0\refint\NorthWind.Sales.Entities.dll
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Sales.Entities\obj\Debug\net8.0\NorthWind.Sales.Entities.pdb
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Sales.Entities\obj\Debug\net8.0\ref\NorthWind.Sales.Entities.dll
+D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Sales.Entities\obj\Debug\net8.0\NorthWind.Sales.Entities.sourcelink.json

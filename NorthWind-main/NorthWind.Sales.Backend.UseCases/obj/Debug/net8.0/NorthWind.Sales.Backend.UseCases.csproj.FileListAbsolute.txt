@@ -237,3 +237,4 @@ D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Sales.Backend.UseCases\obj\Debu
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Sales.Backend.UseCases\obj\Debug\net8.0\refint\NorthWind.Sales.Backend.UseCases.dll
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Sales.Backend.UseCases\obj\Debug\net8.0\NorthWind.Sales.Backend.UseCases.pdb
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Sales.Backend.UseCases\obj\Debug\net8.0\ref\NorthWind.Sales.Backend.UseCases.dll
+D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Sales.Backend.UseCases\obj\Debug\net8.0\NorthWind.Sales.Backend.UseCases.sourcelink.json

@@ -1015,3 +1015,4 @@ D:\AppMoviles\Northwind\NorthWind-main\Northwind.Sales.WebApi\obj\Debug\net8.0\r
 D:\AppMoviles\Northwind\NorthWind-main\Northwind.Sales.WebApi\obj\Debug\net8.0\Northwind.Sales.WebApi.pdb
 D:\AppMoviles\Northwind\NorthWind-main\Northwind.Sales.WebApi\obj\Debug\net8.0\Northwind.Sales.WebApi.genruntimeconfig.cache
 D:\AppMoviles\Northwind\NorthWind-main\Northwind.Sales.WebApi\obj\Debug\net8.0\ref\Northwind.Sales.WebApi.dll
+D:\AppMoviles\Northwind\NorthWind-main\Northwind.Sales.WebApi\obj\Debug\net8.0\Northwind.Sales.WebApi.sourcelink.json

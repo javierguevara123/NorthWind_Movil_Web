@@ -9,13 +9,15 @@ public class ProductDto(
     string name,
     short unitsInStock,
     decimal unitPrice,
-    string ImageUrl)
+    string imageUrl) // <--- CAMBIO 1: Cambiar a minúscula "imageUrl"
 {
     public int Id => id;
     public string Name => name;
     public short UnitsInStock => unitsInStock;
     public decimal UnitPrice => unitPrice;
-    public string ImageUrl => ImageUrl;
+
+    // CAMBIO 2: La propiedad pública (Mayúscula) retorna el parámetro (minúscula)
+    public string ImageUrl => imageUrl;
 
     // Propiedades calculadas (opcional)
     public decimal TotalValue => unitsInStock * unitPrice;
