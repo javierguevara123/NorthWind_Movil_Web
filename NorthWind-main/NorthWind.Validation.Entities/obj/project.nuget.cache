@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "nhX4I3dRX4o=",
+  "success": true,
+  "projectFilePath": "D:\\AppMoviles\\Northwind\\NorthWind-main\\NorthWind.Validation.Entities\\NorthWind.Validation.Entities.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\BAR KARAOKE\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.6\\microsoft.extensions.dependencyinjection.abstractions.9.0.6.nupkg.sha512"
+  ],
+  "logs": []
+}
