@@ -1,0 +1,15 @@
+D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Performance.ConsoleClient\bin\Debug\net9.0\NorthWind.Performance.ConsoleClient.exe
+D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Performance.ConsoleClient\bin\Debug\net9.0\NorthWind.Performance.ConsoleClient.deps.json
+D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Performance.ConsoleClient\bin\Debug\net9.0\NorthWind.Performance.ConsoleClient.runtimeconfig.json
+D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Performance.ConsoleClient\bin\Debug\net9.0\NorthWind.Performance.ConsoleClient.dll
+D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Performance.ConsoleClient\bin\Debug\net9.0\NorthWind.Performance.ConsoleClient.pdb
+D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Performance.ConsoleClient\obj\Debug\net9.0\NorthWind.Performance.ConsoleClient.GeneratedMSBuildEditorConfig.editorconfig
+D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Performance.ConsoleClient\obj\Debug\net9.0\NorthWind.Performance.ConsoleClient.AssemblyInfoInputs.cache
+D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Performance.ConsoleClient\obj\Debug\net9.0\NorthWind.Performance.ConsoleClient.AssemblyInfo.cs
+D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Performance.ConsoleClient\obj\Debug\net9.0\NorthWind.Performance.ConsoleClient.csproj.CoreCompileInputs.cache
+D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Performance.ConsoleClient\obj\Debug\net9.0\NorthWind.Performance.ConsoleClient.sourcelink.json
+D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Performance.ConsoleClient\obj\Debug\net9.0\NorthWind.Performance.ConsoleClient.dll
+D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Performance.ConsoleClient\obj\Debug\net9.0\refint\NorthWind.Performance.ConsoleClient.dll
+D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Performance.ConsoleClient\obj\Debug\net9.0\NorthWind.Performance.ConsoleClient.pdb
+D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Performance.ConsoleClient\obj\Debug\net9.0\NorthWind.Performance.ConsoleClient.genruntimeconfig.cache
+D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Performance.ConsoleClient\obj\Debug\net9.0\ref\NorthWind.Performance.ConsoleClient.dll

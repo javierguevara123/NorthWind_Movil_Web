@@ -119,7 +119,6 @@ internal static class UserManagementController
                     LastName = lastName,
                     Cedula = cedula,
                     NewPassword = newPassword,
-                    ProfilePicture = pictureBytes,
                     CurrentUserEmail = currentUserEmail
                 };
 

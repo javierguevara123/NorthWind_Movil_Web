@@ -379,6 +379,69 @@
         }
       }
     },
+    "/api/performance/users/insert": {
+      "post": {
+        "tags": [
+          "Northwind.Sales.WebApi"
+        ],
+        "operationId": "TestInsertUsers",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UsersPerformanceRequestDto"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UsersPerformanceResultDto"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Bad Request"
+          }
+        }
+      }
+    },
+    "/api/performance/users/select": {
+      "post": {
+        "tags": [
+          "Northwind.Sales.WebApi"
+        ],
+        "operationId": "TestSelectUsers",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UsersPerformanceRequestDto"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UsersPerformanceResultDto"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "/CreateOrder": {
       "post": {
         "tags": [
@@ -561,6 +624,69 @@
           },
           "404": {
             "description": "Not Found"
+          }
+        }
+      }
+    },
+    "/api/performance/products/insert": {
+      "post": {
+        "tags": [
+          "PerformanceProductsController"
+        ],
+        "operationId": "TestInsertProducts",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ProductsPerformanceRequestDto"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProductsPerformanceResultDto"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Bad Request"
+          }
+        }
+      }
+    },
+    "/api/performance/products/select": {
+      "post": {
+        "tags": [
+          "PerformanceProductsController"
+        ],
+        "operationId": "TestSelectProducts",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ProductsPerformanceRequestDto"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProductsPerformanceResultDto"
+                }
+              }
+            }
           }
         }
       }
@@ -857,6 +983,10 @@
           "unitPrice": {
             "type": "number",
             "format": "double"
+          },
+          "imageUrl": {
+            "type": "string",
+            "nullable": true
           }
         },
         "additionalProperties": false
@@ -1191,6 +1321,38 @@
         },
         "additionalProperties": false
       },
+      "ProductsPerformanceRequestDto": {
+        "type": "object",
+        "properties": {
+          "quantity": {
+            "type": "integer",
+            "format": "int32"
+          }
+        },
+        "additionalProperties": false
+      },
+      "ProductsPerformanceResultDto": {
+        "type": "object",
+        "properties": {
+          "operation": {
+            "type": "string",
+            "nullable": true
+          },
+          "quantity": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "elapsedMilliseconds": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "message": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
       "UnlockUserDto": {
         "type": "object",
         "properties": {
@@ -1259,10 +1421,37 @@
           "cedula": {
             "type": "string",
             "nullable": true
-          },
-          "profilePicture": {
+          }
+        },
+        "additionalProperties": false
+      },
+      "UsersPerformanceRequestDto": {
+        "type": "object",
+        "properties": {
+          "quantity": {
+            "type": "integer",
+            "format": "int32"
+          }
+        },
+        "additionalProperties": false
+      },
+      "UsersPerformanceResultDto": {
+        "type": "object",
+        "properties": {
+          "operation": {
             "type": "string",
-            "format": "byte",
+            "nullable": true
+          },
+          "quantity": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "elapsedMilliseconds": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "message": {
+            "type": "string",
             "nullable": true
           }
         },

@@ -11,6 +11,7 @@ D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Membership.Entities\obj\Debug\n
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Membership.Entities\obj\Debug\net8.0\NorthWind.Membership.Entities.AssemblyInfoInputs.cache
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Membership.Entities\obj\Debug\net8.0\NorthWind.Membership.Entities.AssemblyInfo.cs
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Membership.Entities\obj\Debug\net8.0\NorthWind.Membership.Entities.csproj.CoreCompileInputs.cache
+D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Membership.Entities\obj\Debug\net8.0\NorthWind.Membership.Entities.sourcelink.json
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Membership.Entities\obj\Debug\net8.0\NorthWin.3D16B29D.Up2Date
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Membership.Entities\obj\Debug\net8.0\NorthWind.Membership.Entities.dll
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Membership.Entities\obj\Debug\net8.0\refint\NorthWind.Membership.Entities.dll

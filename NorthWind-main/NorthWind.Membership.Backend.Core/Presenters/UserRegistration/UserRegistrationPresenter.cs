@@ -4,11 +4,6 @@ using NorthWind.Membership.Backend.Core.Interfaces.UserRegistration;
 using NorthWind.Membership.Backend.Core.Resources;
 using NorthWind.Result.Entities;
 using NorthWind.Validation.Entities.ValueObjects;
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 
 namespace NorthWind.Membership.Backend.Core.Presenters.UserRegistration
 {

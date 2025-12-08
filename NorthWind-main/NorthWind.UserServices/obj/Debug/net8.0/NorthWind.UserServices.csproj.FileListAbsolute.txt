@@ -102,6 +102,7 @@ D:\AppMoviles\Northwind\NorthWind-main\NorthWind.UserServices\obj\Debug\net8.0\N
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.UserServices\obj\Debug\net8.0\NorthWind.UserServices.AssemblyInfoInputs.cache
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.UserServices\obj\Debug\net8.0\NorthWind.UserServices.AssemblyInfo.cs
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.UserServices\obj\Debug\net8.0\NorthWind.UserServices.csproj.CoreCompileInputs.cache
+D:\AppMoviles\Northwind\NorthWind-main\NorthWind.UserServices\obj\Debug\net8.0\NorthWind.UserServices.sourcelink.json
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.UserServices\obj\Debug\net8.0\NorthWin.B98BC945.Up2Date
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.UserServices\obj\Debug\net8.0\NorthWind.UserServices.dll
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.UserServices\obj\Debug\net8.0\refint\NorthWind.UserServices.dll

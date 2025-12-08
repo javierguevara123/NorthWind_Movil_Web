@@ -143,6 +143,116 @@
     "EndpointName": "GetOrders"
   },
   {
+    "ContainingType": "Microsoft.AspNetCore.Builder.PerformanceProductsController",
+    "Method": "TestInsertProducts",
+    "RelativePath": "api/performance/products/insert",
+    "HttpMethod": "POST",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Microsoft.AspNetCore.Builder.PerformanceProductsController\u002BProductsPerformanceRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Microsoft.AspNetCore.Builder.PerformanceProductsController\u002BProductsPerformanceResultDto",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 400
+      }
+    ],
+    "EndpointName": "TestInsertProducts"
+  },
+  {
+    "ContainingType": "Microsoft.AspNetCore.Builder.PerformanceProductsController",
+    "Method": "TestSelectProducts",
+    "RelativePath": "api/performance/products/select",
+    "HttpMethod": "POST",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Microsoft.AspNetCore.Builder.PerformanceProductsController\u002BProductsPerformanceRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Microsoft.AspNetCore.Builder.PerformanceProductsController\u002BProductsPerformanceResultDto",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "TestSelectProducts"
+  },
+  {
+    "ContainingType": "Microsoft.AspNetCore.Builder.PerformanceUsersController\u002B\u003C\u003Ec",
+    "Method": "\u003CUsePerformanceUsersController\u003Eb__0_0",
+    "RelativePath": "api/performance/users/insert",
+    "HttpMethod": "POST",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Microsoft.AspNetCore.Builder.PerformanceUsersController\u002BUsersPerformanceRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Microsoft.AspNetCore.Builder.PerformanceUsersController\u002BUsersPerformanceResultDto",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 400
+      }
+    ],
+    "EndpointName": "TestInsertUsers"
+  },
+  {
+    "ContainingType": "Microsoft.AspNetCore.Builder.PerformanceUsersController\u002B\u003C\u003Ec",
+    "Method": "\u003CUsePerformanceUsersController\u003Eb__0_1",
+    "RelativePath": "api/performance/users/select",
+    "HttpMethod": "POST",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Microsoft.AspNetCore.Builder.PerformanceUsersController\u002BUsersPerformanceRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Microsoft.AspNetCore.Builder.PerformanceUsersController\u002BUsersPerformanceResultDto",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "TestSelectUsers"
+  },
+  {
     "ContainingType": "Microsoft.AspNetCore.Builder.ProductsController",
     "Method": "GetProducts",
     "RelativePath": "api/products",

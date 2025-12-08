@@ -24,6 +24,6 @@ public class GetProductsQueryDto
     {
         if (PageNumber < 1) PageNumber = 1;
         if (PageSize < 1) PageSize = 10;
-        if (PageSize > 100) PageSize = 100;  // Límite máximo
+        if (PageSize > 100000) PageSize = 100000;  // Límite máximo
     }
 }

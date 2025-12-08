@@ -20,7 +20,7 @@ namespace NorthWind.Membership.Backend.AspNetIdentity.Services
     {
         public async Task<Result<IEnumerable<ValidationError>>> Register(
             UserRegistrationDto userData,
-            string role = "Customer")
+            string role = "Employee")
         {
             Result<IEnumerable<ValidationError>> Result;
 
@@ -39,7 +39,6 @@ namespace NorthWind.Membership.Backend.AspNetIdentity.Services
                 FirstName = userData.FirstName,
                 LastName = userData.LastName,
                 Cedula = userData.Cedula,
-                ProfilePicture = userData.ProfilePicture
             };
 
             var CreateResult = await manager.CreateAsync(User, userData.Password);
@@ -262,8 +261,7 @@ namespace NorthWind.Membership.Backend.AspNetIdentity.Services
 
         public async Task InitializeRoles()
         {
-            // CAMBIO 3: Agregar "Customer" a los roles del sistema
-            string[] roles = { "SuperUser", "Administrator", "Customer" };
+            string[] roles = { "SuperUser", "Administrator", "Employee", "Customer" };
 
             foreach (var role in roles)
             {
@@ -284,7 +282,6 @@ namespace NorthWind.Membership.Backend.AspNetIdentity.Services
             string lastName,
             string cedula,
             string newPassword,
-            byte[]? profilePicture,
             string currentUserEmail)
         {
             var userToUpdate = await manager.FindByNameAsync(email);
@@ -342,11 +339,6 @@ namespace NorthWind.Membership.Backend.AspNetIdentity.Services
             userToUpdate.FirstName = firstName;
             userToUpdate.LastName = lastName;
             userToUpdate.Cedula = cedula;
-
-            if (profilePicture != null && profilePicture.Length > 0)
-            {
-                userToUpdate.ProfilePicture = profilePicture;
-            }
 
             var updateResult = await manager.UpdateAsync(userToUpdate);
 

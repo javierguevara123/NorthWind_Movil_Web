@@ -102,6 +102,7 @@ D:\AppMoviles\Northwind\NorthWind-main\NorthWind.ValidationService.FluentValidat
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.ValidationService.FluentValidation\obj\Debug\net8.0\NorthWind.ValidationService.FluentValidation.AssemblyInfoInputs.cache
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.ValidationService.FluentValidation\obj\Debug\net8.0\NorthWind.ValidationService.FluentValidation.AssemblyInfo.cs
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.ValidationService.FluentValidation\obj\Debug\net8.0\NorthWind.ValidationService.FluentValidation.csproj.CoreCompileInputs.cache
+D:\AppMoviles\Northwind\NorthWind-main\NorthWind.ValidationService.FluentValidation\obj\Debug\net8.0\NorthWind.ValidationService.FluentValidation.sourcelink.json
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.ValidationService.FluentValidation\obj\Debug\net8.0\NorthWin.B536FC6D.Up2Date
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.ValidationService.FluentValidation\obj\Debug\net8.0\NorthWind.ValidationService.FluentValidation.dll
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.ValidationService.FluentValidation\obj\Debug\net8.0\refint\NorthWind.ValidationService.FluentValidation.dll

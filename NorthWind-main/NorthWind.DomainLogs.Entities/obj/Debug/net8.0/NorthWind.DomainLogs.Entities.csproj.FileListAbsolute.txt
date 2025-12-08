@@ -102,6 +102,7 @@ D:\AppMoviles\Northwind\NorthWind-main\NorthWind.DomainLogs.Entities\obj\Debug\n
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.DomainLogs.Entities\obj\Debug\net8.0\NorthWind.DomainLogs.Entities.AssemblyInfoInputs.cache
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.DomainLogs.Entities\obj\Debug\net8.0\NorthWind.DomainLogs.Entities.AssemblyInfo.cs
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.DomainLogs.Entities\obj\Debug\net8.0\NorthWind.DomainLogs.Entities.csproj.CoreCompileInputs.cache
+D:\AppMoviles\Northwind\NorthWind-main\NorthWind.DomainLogs.Entities\obj\Debug\net8.0\NorthWind.DomainLogs.Entities.sourcelink.json
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.DomainLogs.Entities\obj\Debug\net8.0\NorthWin.B24B6788.Up2Date
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.DomainLogs.Entities\obj\Debug\net8.0\NorthWind.DomainLogs.Entities.dll
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.DomainLogs.Entities\obj\Debug\net8.0\refint\NorthWind.DomainLogs.Entities.dll

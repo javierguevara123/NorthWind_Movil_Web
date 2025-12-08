@@ -82,6 +82,7 @@ D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Validation.Entities\obj\Debug\n
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Validation.Entities\obj\Debug\net8.0\NorthWind.Validation.Entities.AssemblyInfoInputs.cache
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Validation.Entities\obj\Debug\net8.0\NorthWind.Validation.Entities.AssemblyInfo.cs
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Validation.Entities\obj\Debug\net8.0\NorthWind.Validation.Entities.csproj.CoreCompileInputs.cache
+D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Validation.Entities\obj\Debug\net8.0\NorthWind.Validation.Entities.sourcelink.json
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Validation.Entities\obj\Debug\net8.0\NorthWind.Validation.Entities.dll
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Validation.Entities\obj\Debug\net8.0\refint\NorthWind.Validation.Entities.dll
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Validation.Entities\obj\Debug\net8.0\NorthWind.Validation.Entities.pdb

@@ -227,10 +227,10 @@ D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Sales.Backend.DataContexts.EFCo
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Sales.Backend.DataContexts.EFCore\obj\Debug\net8.0\NorthWind.Sales.Backend.DataContexts.EFCore.AssemblyInfoInputs.cache
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Sales.Backend.DataContexts.EFCore\obj\Debug\net8.0\NorthWind.Sales.Backend.DataContexts.EFCore.AssemblyInfo.cs
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Sales.Backend.DataContexts.EFCore\obj\Debug\net8.0\NorthWind.Sales.Backend.DataContexts.EFCore.csproj.CoreCompileInputs.cache
+D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Sales.Backend.DataContexts.EFCore\obj\Debug\net8.0\NorthWind.Sales.Backend.DataContexts.EFCore.sourcelink.json
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Sales.Backend.DataContexts.EFCore\obj\Debug\net8.0\NorthWin.CA30F21C.Up2Date
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Sales.Backend.DataContexts.EFCore\obj\Debug\net8.0\NorthWind.Sales.Backend.DataContexts.EFCore.dll
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Sales.Backend.DataContexts.EFCore\obj\Debug\net8.0\refint\NorthWind.Sales.Backend.DataContexts.EFCore.dll
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Sales.Backend.DataContexts.EFCore\obj\Debug\net8.0\NorthWind.Sales.Backend.DataContexts.EFCore.pdb
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Sales.Backend.DataContexts.EFCore\obj\Debug\net8.0\NorthWind.Sales.Backend.DataContexts.EFCore.genruntimeconfig.cache
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Sales.Backend.DataContexts.EFCore\obj\Debug\net8.0\ref\NorthWind.Sales.Backend.DataContexts.EFCore.dll
-D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Sales.Backend.DataContexts.EFCore\obj\Debug\net8.0\NorthWind.Sales.Backend.DataContexts.EFCore.sourcelink.json

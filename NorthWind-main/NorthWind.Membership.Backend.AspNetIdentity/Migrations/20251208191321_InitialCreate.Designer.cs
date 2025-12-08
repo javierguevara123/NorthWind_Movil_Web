@@ -12,7 +12,7 @@ using NorthWind.Membership.Backend.AspNetIdentity.DataContexts;
 namespace NorthWind.Membership.Backend.AspNetIdentity.Migrations
 {
     [DbContext(typeof(NorthWindMembershipContext))]
-    [Migration("20251206042511_InitialCreate")]
+    [Migration("20251208191321_InitialCreate")]
     partial class InitialCreate
     {
         /// <inheritdoc />
@@ -211,9 +211,6 @@ namespace NorthWind.Membership.Backend.AspNetIdentity.Migrations
 
                     b.Property<bool>("PhoneNumberConfirmed")
                         .HasColumnType("bit");
-
-                    b.Property<byte[]>("ProfilePicture")
-                        .HasColumnType("varbinary(max)");
 
                     b.Property<string>("SecurityStamp")
                         .HasColumnType("nvarchar(max)");

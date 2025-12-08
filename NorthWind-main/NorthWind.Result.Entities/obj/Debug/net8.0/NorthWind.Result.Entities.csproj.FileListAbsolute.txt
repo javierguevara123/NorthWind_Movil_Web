@@ -52,6 +52,7 @@ D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Result.Entities\obj\Debug\net8.
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Result.Entities\obj\Debug\net8.0\NorthWind.Result.Entities.AssemblyInfoInputs.cache
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Result.Entities\obj\Debug\net8.0\NorthWind.Result.Entities.AssemblyInfo.cs
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Result.Entities\obj\Debug\net8.0\NorthWind.Result.Entities.csproj.CoreCompileInputs.cache
+D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Result.Entities\obj\Debug\net8.0\NorthWind.Result.Entities.sourcelink.json
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Result.Entities\obj\Debug\net8.0\NorthWind.Result.Entities.dll
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Result.Entities\obj\Debug\net8.0\refint\NorthWind.Result.Entities.dll
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Result.Entities\obj\Debug\net8.0\NorthWind.Result.Entities.pdb

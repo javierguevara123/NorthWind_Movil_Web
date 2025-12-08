@@ -36,7 +36,8 @@ namespace NorthWind.Sales.Backend.UseCases.Products.CreateProduct
             {
                 Name = dto.Name,
                 UnitsInStock = dto.UnitsInStock,
-                UnitPrice = dto.UnitPrice
+                UnitPrice = dto.UnitPrice,
+                ImageUrl = dto.ImageUrl
             };
 
             try

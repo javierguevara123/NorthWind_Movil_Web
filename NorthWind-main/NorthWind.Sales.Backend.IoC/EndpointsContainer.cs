@@ -8,8 +8,10 @@ public static class EndpointsContainer
     {
         app.UseOrdersController();
         app.UseMembershipEndpoints();
+        app.UseMembershipUsersEndpoints();
         app.UseProductsController();
         app.UseLogsController();
+        app.UsePerformanceProductsController();
         app.MapControllers();
         return app;
     }

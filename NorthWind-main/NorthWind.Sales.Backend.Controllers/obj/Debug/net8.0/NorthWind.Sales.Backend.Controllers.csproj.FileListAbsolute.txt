@@ -194,9 +194,9 @@ D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Sales.Backend.Controllers\obj\D
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Sales.Backend.Controllers\obj\Debug\net8.0\NorthWind.Sales.Backend.Controllers.AssemblyInfoInputs.cache
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Sales.Backend.Controllers\obj\Debug\net8.0\NorthWind.Sales.Backend.Controllers.AssemblyInfo.cs
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Sales.Backend.Controllers\obj\Debug\net8.0\NorthWind.Sales.Backend.Controllers.csproj.CoreCompileInputs.cache
+D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Sales.Backend.Controllers\obj\Debug\net8.0\NorthWind.Sales.Backend.Controllers.sourcelink.json
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Sales.Backend.Controllers\obj\Debug\net8.0\NorthWin.F1357F35.Up2Date
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Sales.Backend.Controllers\obj\Debug\net8.0\NorthWind.Sales.Backend.Controllers.dll
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Sales.Backend.Controllers\obj\Debug\net8.0\refint\NorthWind.Sales.Backend.Controllers.dll
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Sales.Backend.Controllers\obj\Debug\net8.0\NorthWind.Sales.Backend.Controllers.pdb
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Sales.Backend.Controllers\obj\Debug\net8.0\ref\NorthWind.Sales.Backend.Controllers.dll
-D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Sales.Backend.Controllers\obj\Debug\net8.0\NorthWind.Sales.Backend.Controllers.sourcelink.json

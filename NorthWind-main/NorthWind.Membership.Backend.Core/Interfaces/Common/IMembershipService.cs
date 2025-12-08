@@ -12,7 +12,7 @@ namespace NorthWind.Membership.Backend.Core.Interfaces.Common
     {
         // Registro y Login
         // CAMBIO: 'role' por defecto ahora es "Customer" para el flujo B2C
-        Task<Result<IEnumerable<ValidationError>>> Register(UserRegistrationDto userData, string role = "Customer");
+        Task<Result<IEnumerable<ValidationError>>> Register(UserRegistrationDto userData, string role = "Employee");
 
         Task<UserDto> GetUserByCredentials(UserCredentialsDto userData);
 
@@ -32,7 +32,6 @@ namespace NorthWind.Membership.Backend.Core.Interfaces.Common
             string lastName,
             string cedula,
             string newPassword,
-            byte[]? profilePicture,
             string currentUserEmail);
         Task<Result<IEnumerable<ValidationError>>> DeleteUser(string email, string currentUserEmail);
         Task<UserInfoDto> GetUserById(string userId);

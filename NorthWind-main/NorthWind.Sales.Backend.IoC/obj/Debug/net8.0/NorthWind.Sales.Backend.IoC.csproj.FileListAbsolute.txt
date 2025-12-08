@@ -288,6 +288,12 @@ D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\Movil\Northwind-Movil\NorthWind-main\Nor
 D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\Movil\Northwind-Movil\NorthWind-main\NorthWind.Sales.Backend.IoC\obj\Debug\net8.0\refint\NorthWind.Sales.Backend.IoC.dll
 D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\Movil\Northwind-Movil\NorthWind-main\NorthWind.Sales.Backend.IoC\obj\Debug\net8.0\NorthWind.Sales.Backend.IoC.pdb
 D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\Movil\Northwind-Movil\NorthWind-main\NorthWind.Sales.Backend.IoC\obj\Debug\net8.0\ref\NorthWind.Sales.Backend.IoC.dll
+D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Sales.Backend.IoC\obj\Debug\net8.0\NorthWind.Sales.Backend.IoC.csproj.AssemblyReference.cache
+D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Sales.Backend.IoC\obj\Debug\net8.0\NorthWind.Sales.Backend.IoC.GeneratedMSBuildEditorConfig.editorconfig
+D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Sales.Backend.IoC\obj\Debug\net8.0\NorthWind.Sales.Backend.IoC.AssemblyInfoInputs.cache
+D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Sales.Backend.IoC\obj\Debug\net8.0\NorthWind.Sales.Backend.IoC.AssemblyInfo.cs
+D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Sales.Backend.IoC\obj\Debug\net8.0\NorthWind.Sales.Backend.IoC.csproj.CoreCompileInputs.cache
+D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Sales.Backend.IoC\obj\Debug\net8.0\NorthWind.Sales.Backend.IoC.sourcelink.json
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Sales.Backend.IoC\bin\Debug\net8.0\NorthWind.Sales.Backend.IoC.deps.json
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Sales.Backend.IoC\bin\Debug\net8.0\NorthWind.Sales.Backend.IoC.dll
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Sales.Backend.IoC\bin\Debug\net8.0\NorthWind.Sales.Backend.IoC.pdb
@@ -333,14 +339,8 @@ D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Sales.Backend.IoC\bin\Debug\net
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Sales.Backend.IoC\bin\Debug\net8.0\NorthWind.Sales.Backend.BusinessObjects.pdb
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Sales.Backend.IoC\bin\Debug\net8.0\NorthWind.Sales.Entities.pdb
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Sales.Backend.IoC\bin\Debug\net8.0\NorthWind.Validation.Entities.pdb
-D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Sales.Backend.IoC\obj\Debug\net8.0\NorthWind.Sales.Backend.IoC.csproj.AssemblyReference.cache
-D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Sales.Backend.IoC\obj\Debug\net8.0\NorthWind.Sales.Backend.IoC.GeneratedMSBuildEditorConfig.editorconfig
-D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Sales.Backend.IoC\obj\Debug\net8.0\NorthWind.Sales.Backend.IoC.AssemblyInfoInputs.cache
-D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Sales.Backend.IoC\obj\Debug\net8.0\NorthWind.Sales.Backend.IoC.AssemblyInfo.cs
-D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Sales.Backend.IoC\obj\Debug\net8.0\NorthWind.Sales.Backend.IoC.csproj.CoreCompileInputs.cache
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Sales.Backend.IoC\obj\Debug\net8.0\NorthWin.D1B769B0.Up2Date
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Sales.Backend.IoC\obj\Debug\net8.0\NorthWind.Sales.Backend.IoC.dll
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Sales.Backend.IoC\obj\Debug\net8.0\refint\NorthWind.Sales.Backend.IoC.dll
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Sales.Backend.IoC\obj\Debug\net8.0\NorthWind.Sales.Backend.IoC.pdb
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Sales.Backend.IoC\obj\Debug\net8.0\ref\NorthWind.Sales.Backend.IoC.dll
-D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Sales.Backend.IoC\obj\Debug\net8.0\NorthWind.Sales.Backend.IoC.sourcelink.json

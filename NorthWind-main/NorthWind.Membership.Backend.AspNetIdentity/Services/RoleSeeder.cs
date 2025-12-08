@@ -12,7 +12,7 @@ namespace NorthWind.Membership.Backend.AspNetIdentity.Services
             var userManager = serviceProvider.GetRequiredService<UserManager<NorthWindUser>>();
 
             // CAMBIO: Roles del sistema
-            string[] roles = { "SuperUser", "Administrator", "Customer" };
+            string[] roles = { "SuperUser", "Administrator", "Employee", "Customer" };
 
             foreach (var role in roles)
             {
@@ -58,7 +58,6 @@ namespace NorthWind.Membership.Backend.AspNetIdentity.Services
                     Cedula = "1234567890",
                     EmailConfirmed = true,
                     // ASIGNACIÓN DE LA FOTO
-                    ProfilePicture = defaultProfilePicture
                 };
 
                 var result = await userManager.CreateAsync(superUser, "SuperUser123!");

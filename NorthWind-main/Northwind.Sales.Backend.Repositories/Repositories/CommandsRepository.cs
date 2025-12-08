@@ -31,19 +31,16 @@ internal class CommandsRepository(INorthWindSalesCommandsDataContext context) : 
 
     public async Task<int> CreateProduct(Product product)
     {
-        var sw = Stopwatch.StartNew();
 
         var productEntity = new Entities.Product
         {
             Name = product.Name,
             UnitPrice = product.UnitPrice,
             UnitsInStock = product.UnitsInStock,
+            ImageUrl = product.ImageUrl
         };
 
         await context.AddAsync(productEntity);
-
-        sw.Stop();
-        Console.WriteLine($"🕒 Tiempo CreateProduct en CommandsRepository: {sw.ElapsedMilliseconds} ms");
 
         return productEntity.Id;
     }
@@ -58,6 +55,7 @@ internal class CommandsRepository(INorthWindSalesCommandsDataContext context) : 
             Name = product.Name,
             UnitPrice = product.UnitPrice,
             UnitsInStock = product.UnitsInStock,
+            ImageUrl = product.ImageUrl,
         };
 
         context.Update(productEntity);

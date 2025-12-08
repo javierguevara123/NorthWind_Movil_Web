@@ -10,15 +10,18 @@ namespace NorthWind.Sales.Backend.Repositories.Repositories
     {
         // ========== PRODUCTS ==========
 
+        // ⚠️ ADVERTENCIA: Este método es peligroso con 300k registros.
+        // Se agregó AsNoTracking(), pero idealmente no deberías usarlo con tantos datos.
         public async Task<IEnumerable<ProductDto>> GetAllProducts()
         {
             var queryable = context.Products
+                .AsNoTracking() // <--- CRÍTICO: Mejora rendimiento de lectura
                 .Select(p => new ProductDto(
                     p.Id,
                     p.Name,
                     p.UnitsInStock,
                     p.UnitPrice,
-                    p.ImageUrl // <--- NUEVO: Mapeo de la imagen
+                    p.ImageUrl
                 ));
 
             return await context.ToListAsync(queryable);
@@ -26,13 +29,14 @@ namespace NorthWind.Sales.Backend.Repositories.Repositories
 
         public async Task<bool> ProductExists(int productId)
         {
-            var queryable = context.Products.Where(p => p.Id == productId);
-            return await context.AnyAsync(queryable);
+            // AsNoTracking no es necesario en AnyAsync, pero es buena práctica en la base
+            return await context.Products.AnyAsync(p => p.Id == productId);
         }
 
         public async Task<short> GetCommittedUnits(int productId)
         {
             var queryable = context.OrderDetails
+                .AsNoTracking() // <--- CRÍTICO
                 .Where(od => od.ProductId == productId)
                 .Select(od => (int)od.Quantity);
 
@@ -43,30 +47,32 @@ namespace NorthWind.Sales.Backend.Repositories.Repositories
         public async Task<ProductDto?> GetProductById(int productId)
         {
             var queryable = context.Products
+                .AsNoTracking() // <--- CRÍTICO
                 .Where(p => p.Id == productId)
                 .Select(p => new ProductDto(
                     p.Id,
                     p.Name,
                     p.UnitsInStock,
                     p.UnitPrice,
-                    p.ImageUrl // <--- NUEVO: Mapeo de la imagen
+                    p.ImageUrl
                 ));
 
             return await context.FirstOrDefaultAync(queryable);
         }
 
-        // ========== PRODUCTS CON PAGINACIÓN ==========
+        // ========== PRODUCTS CON PAGINACIÓN (OPTIMIZADO) ==========
 
         public async Task<PagedResultDto<ProductDto>> GetProductsPaged(GetProductsQueryDto query)
         {
-            // 1. Crear query base
-            var queryable = context.Products.AsQueryable();
+            // 1. Crear query base con AsNoTracking
+            var queryable = context.Products.AsNoTracking(); // <--- CRÍTICO
 
             // 2. Aplicar filtros
             if (!string.IsNullOrWhiteSpace(query.SearchTerm))
             {
-                var searchTerm = query.SearchTerm.ToLower();
-                queryable = queryable.Where(p => p.Name.ToLower().Contains(searchTerm));
+                var searchTerm = query.SearchTerm; // Quitamos ToLower() aquí para dejar que la BD decida (depende del Collation)
+                // EF Core traduce Contains a SQL LIKE '%term%', que suele ser Case Insensitive por defecto en SQL Server
+                queryable = queryable.Where(p => p.Name.Contains(searchTerm));
             }
 
             if (query.MinPrice.HasValue)
@@ -75,11 +81,11 @@ namespace NorthWind.Sales.Backend.Repositories.Repositories
             if (query.MaxPrice.HasValue)
                 queryable = queryable.Where(p => p.UnitPrice <= query.MaxPrice.Value);
 
-            // Filtro de stock bajo (opcional, ajustado a lógica B2C si se desea)
             if (query.IsLowStock.HasValue && query.IsLowStock.Value)
                 queryable = queryable.Where(p => p.UnitsInStock < 10);
 
             // 3. Obtener total de registros
+            // CountAsync es rápido, pero con 300k filas requiere índices (ver punto 3 abajo)
             var totalCount = await context.CountAsync(queryable);
 
             // 4. Aplicar ordenamiento
@@ -94,13 +100,12 @@ namespace NorthWind.Sales.Backend.Repositories.Repositories
                     p.Name,
                     p.UnitsInStock,
                     p.UnitPrice,
-                    p.ImageUrl // <--- NUEVO: Mapeo de la imagen en lista paginada
+                    p.ImageUrl
                 ));
 
             // 6. Ejecutar query
             var items = await context.ToListAsync(pagedQuery);
 
-            // 7. Retornar resultado paginado
             return new PagedResultDto<ProductDto>
             {
                 Items = items,

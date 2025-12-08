@@ -116,6 +116,7 @@ D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Exceptions.Entities\obj\Debug\n
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Exceptions.Entities\obj\Debug\net8.0\NorthWind.Exceptions.Entities.AssemblyInfoInputs.cache
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Exceptions.Entities\obj\Debug\net8.0\NorthWind.Exceptions.Entities.AssemblyInfo.cs
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Exceptions.Entities\obj\Debug\net8.0\NorthWind.Exceptions.Entities.csproj.CoreCompileInputs.cache
+D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Exceptions.Entities\obj\Debug\net8.0\NorthWind.Exceptions.Entities.sourcelink.json
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Exceptions.Entities\obj\Debug\net8.0\NorthWin.65329DA7.Up2Date
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Exceptions.Entities\obj\Debug\net8.0\NorthWind.Exceptions.Entities.dll
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Exceptions.Entities\obj\Debug\net8.0\refint\NorthWind.Exceptions.Entities.dll

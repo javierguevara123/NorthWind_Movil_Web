@@ -867,6 +867,14 @@ D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\Movil\Northwind-Movil\NorthWind-main\Nor
 D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\Movil\Northwind-Movil\NorthWind-main\Northwind.Sales.WebApi\obj\Debug\net8.0\Northwind.Sales.WebApi.genruntimeconfig.cache
 D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\Movil\Northwind-Movil\NorthWind-main\Northwind.Sales.WebApi\obj\Debug\net8.0\ref\Northwind.Sales.WebApi.dll
 D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\Movil\Northwind-Movil\NorthWind-main\Northwind.Sales.WebApi\bin\Debug\net8.0\Assets\default-avatar.png
+D:\AppMoviles\Northwind\NorthWind-main\Northwind.Sales.WebApi\obj\Debug\net8.0\Northwind.Sales.WebApi.csproj.AssemblyReference.cache
+D:\AppMoviles\Northwind\NorthWind-main\Northwind.Sales.WebApi\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\AppMoviles\Northwind\NorthWind-main\Northwind.Sales.WebApi\obj\Debug\net8.0\Northwind.Sales.WebApi.GeneratedMSBuildEditorConfig.editorconfig
+D:\AppMoviles\Northwind\NorthWind-main\Northwind.Sales.WebApi\obj\Debug\net8.0\Northwind.Sales.WebApi.AssemblyInfoInputs.cache
+D:\AppMoviles\Northwind\NorthWind-main\Northwind.Sales.WebApi\obj\Debug\net8.0\Northwind.Sales.WebApi.AssemblyInfo.cs
+D:\AppMoviles\Northwind\NorthWind-main\Northwind.Sales.WebApi\obj\Debug\net8.0\Northwind.Sales.WebApi.csproj.CoreCompileInputs.cache
+D:\AppMoviles\Northwind\NorthWind-main\Northwind.Sales.WebApi\obj\Debug\net8.0\Northwind.Sales.WebApi.MvcApplicationPartsAssemblyInfo.cache
+D:\AppMoviles\Northwind\NorthWind-main\Northwind.Sales.WebApi\obj\Debug\net8.0\Northwind.Sales.WebApi.sourcelink.json
 D:\AppMoviles\Northwind\NorthWind-main\Northwind.Sales.WebApi\bin\Debug\net8.0\appsettings.Development.json
 D:\AppMoviles\Northwind\NorthWind-main\Northwind.Sales.WebApi\bin\Debug\net8.0\appsettings.json
 D:\AppMoviles\Northwind\NorthWind-main\Northwind.Sales.WebApi\bin\Debug\net8.0\Northwind.Sales.WebApi.staticwebassets.endpoints.json
@@ -992,14 +1000,7 @@ D:\AppMoviles\Northwind\NorthWind-main\Northwind.Sales.WebApi\bin\Debug\net8.0\N
 D:\AppMoviles\Northwind\NorthWind-main\Northwind.Sales.WebApi\bin\Debug\net8.0\NorthWind.UserServices.pdb
 D:\AppMoviles\Northwind\NorthWind-main\Northwind.Sales.WebApi\bin\Debug\net8.0\NorthWind.Validation.Entities.pdb
 D:\AppMoviles\Northwind\NorthWind-main\Northwind.Sales.WebApi\bin\Debug\net8.0\NorthWind.ValidationService.FluentValidation.pdb
-D:\AppMoviles\Northwind\NorthWind-main\Northwind.Sales.WebApi\obj\Debug\net8.0\Northwind.Sales.WebApi.csproj.AssemblyReference.cache
-D:\AppMoviles\Northwind\NorthWind-main\Northwind.Sales.WebApi\obj\Debug\net8.0\rpswa.dswa.cache.json
-D:\AppMoviles\Northwind\NorthWind-main\Northwind.Sales.WebApi\obj\Debug\net8.0\Northwind.Sales.WebApi.GeneratedMSBuildEditorConfig.editorconfig
-D:\AppMoviles\Northwind\NorthWind-main\Northwind.Sales.WebApi\obj\Debug\net8.0\Northwind.Sales.WebApi.AssemblyInfoInputs.cache
-D:\AppMoviles\Northwind\NorthWind-main\Northwind.Sales.WebApi\obj\Debug\net8.0\Northwind.Sales.WebApi.AssemblyInfo.cs
-D:\AppMoviles\Northwind\NorthWind-main\Northwind.Sales.WebApi\obj\Debug\net8.0\Northwind.Sales.WebApi.csproj.CoreCompileInputs.cache
 D:\AppMoviles\Northwind\NorthWind-main\Northwind.Sales.WebApi\obj\Debug\net8.0\Northwind.Sales.WebApi.MvcApplicationPartsAssemblyInfo.cs
-D:\AppMoviles\Northwind\NorthWind-main\Northwind.Sales.WebApi\obj\Debug\net8.0\Northwind.Sales.WebApi.MvcApplicationPartsAssemblyInfo.cache
 D:\AppMoviles\Northwind\NorthWind-main\Northwind.Sales.WebApi\obj\Debug\net8.0\rjimswa.dswa.cache.json
 D:\AppMoviles\Northwind\NorthWind-main\Northwind.Sales.WebApi\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
 D:\AppMoviles\Northwind\NorthWind-main\Northwind.Sales.WebApi\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
@@ -1015,4 +1016,3 @@ D:\AppMoviles\Northwind\NorthWind-main\Northwind.Sales.WebApi\obj\Debug\net8.0\r
 D:\AppMoviles\Northwind\NorthWind-main\Northwind.Sales.WebApi\obj\Debug\net8.0\Northwind.Sales.WebApi.pdb
 D:\AppMoviles\Northwind\NorthWind-main\Northwind.Sales.WebApi\obj\Debug\net8.0\Northwind.Sales.WebApi.genruntimeconfig.cache
 D:\AppMoviles\Northwind\NorthWind-main\Northwind.Sales.WebApi\obj\Debug\net8.0\ref\Northwind.Sales.WebApi.dll
-D:\AppMoviles\Northwind\NorthWind-main\Northwind.Sales.WebApi\obj\Debug\net8.0\Northwind.Sales.WebApi.sourcelink.json

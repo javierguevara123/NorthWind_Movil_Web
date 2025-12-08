@@ -1,3 +1,11 @@
+D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Membership.Backend.AspNetIdentity\obj\Debug\net8.0\NorthWind.Membership.Backend.AspNetIdentity.csproj.AssemblyReference.cache
+D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Membership.Backend.AspNetIdentity\obj\Debug\net8.0\NorthWind.Membership.Backend.AspNetIdentity.Resources.Messages.resources
+D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Membership.Backend.AspNetIdentity\obj\Debug\net8.0\NorthWind.Membership.Backend.AspNetIdentity.csproj.GenerateResource.cache
+D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Membership.Backend.AspNetIdentity\obj\Debug\net8.0\NorthWind.Membership.Backend.AspNetIdentity.GeneratedMSBuildEditorConfig.editorconfig
+D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Membership.Backend.AspNetIdentity\obj\Debug\net8.0\NorthWind.Membership.Backend.AspNetIdentity.AssemblyInfoInputs.cache
+D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Membership.Backend.AspNetIdentity\obj\Debug\net8.0\NorthWind.Membership.Backend.AspNetIdentity.AssemblyInfo.cs
+D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Membership.Backend.AspNetIdentity\obj\Debug\net8.0\NorthWind.Membership.Backend.AspNetIdentity.csproj.CoreCompileInputs.cache
+D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Membership.Backend.AspNetIdentity\obj\Debug\net8.0\NorthWind.Membership.Backend.AspNetIdentity.sourcelink.json
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Membership.Backend.AspNetIdentity\bin\Debug\net8.0\NorthWind.Membership.Backend.AspNetIdentity.deps.json
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Membership.Backend.AspNetIdentity\bin\Debug\net8.0\NorthWind.Membership.Backend.AspNetIdentity.runtimeconfig.json
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Membership.Backend.AspNetIdentity\bin\Debug\net8.0\NorthWind.Membership.Backend.AspNetIdentity.dll
@@ -10,13 +18,6 @@ D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Membership.Backend.AspNetIdenti
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Membership.Backend.AspNetIdentity\bin\Debug\net8.0\NorthWind.Membership.Entities.pdb
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Membership.Backend.AspNetIdentity\bin\Debug\net8.0\NorthWind.Result.Entities.pdb
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Membership.Backend.AspNetIdentity\bin\Debug\net8.0\NorthWind.Validation.Entities.pdb
-D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Membership.Backend.AspNetIdentity\obj\Debug\net8.0\NorthWind.Membership.Backend.AspNetIdentity.csproj.AssemblyReference.cache
-D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Membership.Backend.AspNetIdentity\obj\Debug\net8.0\NorthWind.Membership.Backend.AspNetIdentity.Resources.Messages.resources
-D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Membership.Backend.AspNetIdentity\obj\Debug\net8.0\NorthWind.Membership.Backend.AspNetIdentity.csproj.GenerateResource.cache
-D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Membership.Backend.AspNetIdentity\obj\Debug\net8.0\NorthWind.Membership.Backend.AspNetIdentity.GeneratedMSBuildEditorConfig.editorconfig
-D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Membership.Backend.AspNetIdentity\obj\Debug\net8.0\NorthWind.Membership.Backend.AspNetIdentity.AssemblyInfoInputs.cache
-D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Membership.Backend.AspNetIdentity\obj\Debug\net8.0\NorthWind.Membership.Backend.AspNetIdentity.AssemblyInfo.cs
-D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Membership.Backend.AspNetIdentity\obj\Debug\net8.0\NorthWind.Membership.Backend.AspNetIdentity.csproj.CoreCompileInputs.cache
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Membership.Backend.AspNetIdentity\obj\Debug\net8.0\NorthWin.9281C06D.Up2Date
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Membership.Backend.AspNetIdentity\obj\Debug\net8.0\NorthWind.Membership.Backend.AspNetIdentity.dll
 D:\AppMoviles\Northwind\NorthWind-main\NorthWind.Membership.Backend.AspNetIdentity\obj\Debug\net8.0\refint\NorthWind.Membership.Backend.AspNetIdentity.dll
